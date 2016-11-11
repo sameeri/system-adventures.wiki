@@ -1,6 +1,6 @@
 ### Adventure
 
-> Understand what is happening when we run gcc
+> Understand what is happening behind the scenes when we run gcc
 
 There is a lot happening when we run the gcc command. But alas! It is hidden from our eyes. 
 

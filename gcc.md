@@ -1,6 +1,6 @@
 ### Adventure 
 
-> Learn the C compilation process, using gcc
+> Get started with gnu compiler collection. (gcc)
 
 ### gcc
 

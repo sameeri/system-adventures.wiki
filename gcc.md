@@ -54,7 +54,7 @@ Let's go ahead and compile the program.
 
 ```sh
 $ gcc hello.c
-``
+```
 
 No errors? Good. 
 
@@ -69,14 +69,14 @@ $ a
 -bash: a: command not found
 ```
 
-Well?
+Well? Does not the file exist?
 
 ```
 $ ls
 a.exe  hello.c
 ```
 
-What??
+What?? Creepy! What's going on?
 
 Okay can we just run it from outside Cygwin, maybe from a command prompt(cmd.exe)?
 
@@ -95,7 +95,7 @@ c:\cygwin64\usr\c>a
 Hello World!
 ```
 
-Observation #2
+Observation #1
 
 The gcc compiler can be used on Windows. We need to install Cygwin & add the gcc Devel package to run gcc.
 
@@ -104,6 +104,10 @@ Observation #2
 The gcc compiler produces a Windows compatible .exe, when run on top of Cygwin.
 
 Observation #3
+
+Cygwin cannot run Windows binaries!
+
+Observation #4
 
 The executable thus produced need cygwin.dll as a dependency to run. This is a dynamic/run time dependency. If found in the PATH, the program will execute.
 

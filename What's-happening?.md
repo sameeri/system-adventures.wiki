@@ -166,7 +166,7 @@ Well?
 
 ```sh
 $ ls
-a.exe  hello.c  hello.exe  hello.i  hello.o  hello.p  hello.s
+a.exe  hello.c  hello.exe  hello.i  hello.o  hello.s
 
 ```
 

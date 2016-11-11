@@ -174,6 +174,21 @@ Whoa!! New files. Interesting.
 
 The `--save-temp` option did not delete some "intermediate" files.
 
-The `hello.i`, `hello.p`, `hello.o` and `hello.s` are all new.
+The `hello.i`, `hello.o` and `hello.s` are all new.
 
 This is extremely interesting.
+
+Okay! What are all these files?
+
+We can look at these files in a standard text editor and see the differences.
+
+Seeking some help from the gnu website, https://gcc.gnu.org/onlinedocs/gcc-4.9.2/gcc/Overall-Options.html#Overall-Options
+
+|file|type|
+|----|----|
+|file.c|C source code that must be preprocessed.|
+|file.i|C source code that should not be preprocessed.|
+|file.s|Assembler code.|
+|file.o|Object code|
+
+Way to go!

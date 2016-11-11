@@ -97,19 +97,19 @@ Hello World!
 
 #### Observations 
 
-Observation #1
+* Observation #1
 
 The gcc compiler can be used on Windows. We need to install Cygwin & add the gcc Devel package to run gcc.
 
-Observation #2
+* Observation #2
 
 The gcc compiler produces a Windows compatible .exe, when run on top of Cygwin.
 
-Observation #3
+* Observation #3
 
 Cygwin cannot run Windows binaries!
 
-Observation #4
+* Observation #4
 
 The executable thus produced need cygwin.dll as a dependency to run. This is a dynamic/run time dependency. If found in the PATH, the program will execute.
 

@@ -148,4 +148,32 @@ $ gcc hello.c -o hello.exe -time
 # collect2 0.03 0.06
 ```
 
-Not much help.
+Not much help.But seems there are three steps? Maybe? 
+
+### The `--save-temp` option
+
+```sh
+-save-temps              Do not delete intermediate files
+```
+
+Intermediate files? What Intermediate files??
+
+```sh
+$ gcc hello.c -o hello.exe --save-temp
+```
+
+Well?
+
+```sh
+$ ls
+a.exe  hello.c  hello.exe  hello.i  hello.o  hello.p  hello.s
+
+```
+
+Whoa!! New files. Interesting.
+
+The `--save-temp` option did not delete some "intermediate" files.
+
+The `hello.i`, `hello.p`, `hello.o` and `hello.s` are all new.
+
+This is extremely interesting.

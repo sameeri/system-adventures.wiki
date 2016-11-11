@@ -167,7 +167,11 @@ dumpbin can understand two types of file formats. The `COFF`, 'PE', and the `PE+
 
 These files are the binary formats for exectuables on the Unix-based and the Windows Operating systems.
 
-References:
+These file formats are open specifications so that language providers can build tools to correctly generate the types of files the OS expects.
+
+##### References:
+
+Always good to look at:
 
 https://en.wikipedia.org/wiki/COFF
 

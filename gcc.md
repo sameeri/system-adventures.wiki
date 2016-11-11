@@ -95,6 +95,8 @@ c:\cygwin64\usr\c>a
 Hello World!
 ```
 
+#### Observations 
+
 Observation #1
 
 The gcc compiler can be used on Windows. We need to install Cygwin & add the gcc Devel package to run gcc.

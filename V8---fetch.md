@@ -38,6 +38,8 @@ subprocess.CalledProcessError: Command '('C:\\sameeri\\open\\depot_tools\\python
 ith_branch_heads')' returned non-zero exit status 2
 ```
 
+https://bugs.chromium.org/p/chromium/issues/detail?id=230691
+
 https://chromium.googlesource.com/chromium/src/+/master/docs/windows_build_instructions.md
 
 

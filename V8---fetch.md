@@ -202,3 +202,24 @@ If you really want to run this, either run
 `python gypfiles/gyp_v8` explicitly by hand
 or set the environment variable GYP_CHROMIUM_NO_ACTION=0.
 ```
+
+```sh
+C:\sameeri\adventures>cd v8
+```
+
+```sh
+C:\sameeri\adventures\v8>python gypfiles/gyp_v8
+Updating projects from gyp files...
+```
+
+http://stackoverflow.com/questions/38015585/cannot-generate-solution-file-of-v8-with-gyp-for-visual-studio-2013
+
+
+```sh
+C:\sameeri\adventures\v8>set GYP_GENERATORS=msvs
+
+C:\sameeri\adventures\v8>python gypfiles/gyp_v8
+Updating projects from gyp files...
+```
+
+Open All.sln in Visual Studio.

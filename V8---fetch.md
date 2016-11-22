@@ -76,3 +76,129 @@ http://stackoverflow.com/questions/35031964/build-chromium-in-visual-studio-2015
 C:\sameeri\adventures>set GYP_MSVS_VERSION=2015
 ```
 
+```sh
+C:\sameeri\adventures>gclient sync
+Syncing projects: 100% (22/22), done.
+
+________ running 'C:\sameeri\open\depot_tools\python276_bin\python.exe v8/gypfil
+es/landmines.py' in 'C:\sameeri\adventures'
+Clobbering due to missing landmines file.
+
+________ running 'download_from_google_storage --no_resume --platform=win32 --no
+_auth --bucket chromium-clang-format -s v8/buildtools/win/clang-format.exe.sha1'
+ in 'C:\sameeri\adventures'
+0> Downloading v8/buildtools/win/clang-format.exe...
+Success!
+Downloading 1 files took 9.083000 second(s)
+
+________ running 'download_from_google_storage --no_resume --platform=darwin --n
+o_auth --bucket chromium-clang-format -s v8/buildtools/mac/clang-format.sha1' in
+ 'C:\sameeri\adventures'
+The current platform doesn't match "darwin", skipping.
+
+________ running 'download_from_google_storage --no_resume --platform=linux* --n
+o_auth --bucket chromium-clang-format -s v8/buildtools/linux64/clang-format.sha1
+' in 'C:\sameeri\adventures'
+The current platform doesn't match "linux*", skipping.
+
+________ running 'C:\sameeri\open\depot_tools\python276_bin\python.exe v8/tools/
+gcmole/download_gcmole_tools.py' in 'C:\sameeri\adventures'
+Skipping gcmole download as gcmole is not set in gyp flags.
+
+________ running 'C:\sameeri\open\depot_tools\python276_bin\python.exe v8/tools/
+jsfunfuzz/download_jsfunfuzz.py' in 'C:\sameeri\adventures'
+Skipping jsfunfuzz download as jsfunfuzz is not set in gyp flags.
+
+________ running 'download_from_google_storage --no_resume --platform=win32 --no
+_auth --bucket chromium-luci -d v8/tools/luci-go/win64' in 'C:\sameeri\adventure
+s'
+0> Downloading v8/tools/luci-go/win64\isolate.exe...
+Success!
+Downloading 1 files took 11.138000 second(s)
+Hook 'download_from_google_storage --no_resume --platform=win32 --no_auth --buck
+et chromium-luci -d v8/tools/luci-go/win64' took 11.29 secs
+
+________ running 'download_from_google_storage --no_resume --platform=darwin --n
+o_auth --bucket chromium-luci -d v8/tools/luci-go/mac64' in 'C:\sameeri\adventur
+es'
+The current platform doesn't match "darwin", skipping.
+
+________ running 'download_from_google_storage --no_resume --platform=linux* --n
+o_auth --bucket chromium-luci -d v8/tools/luci-go/linux64' in 'C:\sameeri\advent
+ures'
+The current platform doesn't match "linux*", skipping.
+
+________ running 'download_from_google_storage --no_resume --platform=win32 --no
+_auth --bucket chromium-gn -s v8/buildtools/win/gn.exe.sha1' in 'C:\sameeri\adve
+ntures'
+0> Downloading v8/buildtools/win/gn.exe...
+Success!
+Downloading 1 files took 7.934000 second(s)
+
+________ running 'download_from_google_storage --no_resume --platform=darwin --n
+o_auth --bucket chromium-gn -s v8/buildtools/mac/gn.sha1' in 'C:\sameeri\adventu
+res'
+The current platform doesn't match "darwin", skipping.
+
+________ running 'download_from_google_storage --no_resume --platform=linux* --n
+o_auth --bucket chromium-gn -s v8/buildtools/linux64/gn.sha1' in 'C:\sameeri\adv
+entures'
+The current platform doesn't match "linux*", skipping.
+
+________ running 'download_from_google_storage --no_resume --no_auth -u --bucket
+ v8-wasm-fuzzer -s v8/test/fuzzer/wasm.tar.gz.sha1' in 'C:\sameeri\adventures'
+0> Downloading v8/test/fuzzer/wasm.tar.gz...
+0> Extracting 646 entries from v8/test/fuzzer/wasm.tar.gz to v8/test/fuzzer/wasm
+
+Success!
+Downloading 1 files took 12.529000 second(s)
+Hook 'download_from_google_storage --no_resume --no_auth -u --bucket v8-wasm-fuz
+zer -s v8/test/fuzzer/wasm.tar.gz.sha1' took 12.73 secs
+
+________ running 'download_from_google_storage --no_resume --no_auth -u --bucket
+ v8-wasm-asmjs-fuzzer -s v8/test/fuzzer/wasm_asmjs.tar.gz.sha1' in 'C:\sameeri\a
+dventures'
+0> Downloading v8/test/fuzzer/wasm_asmjs.tar.gz...
+0> Extracting 172 entries from v8/test/fuzzer/wasm_asmjs.tar.gz to v8/test/fuzze
+r/wasm_asmjs
+Success!
+Downloading 1 files took 8.454000 second(s)
+
+________ running 'download_from_google_storage --no_resume --no_auth -u --bucket
+ chromium-v8-closure-compiler -s v8/src/inspector/build/closure-compiler.tar.gz.
+sha1' in 'C:\sameeri\adventures'
+0> Downloading v8/src/inspector/build/closure-compiler.tar.gz...
+0> Extracting 4 entries from v8/src/inspector/build/closure-compiler.tar.gz to v
+8/src/inspector/build/closure-compiler
+Success!
+Downloading 1 files took 8.939000 second(s)
+
+________ running 'C:\sameeri\open\depot_tools\python276_bin\python.exe v8/build/
+linux/sysroot_scripts/install-sysroot.py --running-as-hook' in 'C:\sameeri\adven
+tures'
+
+________ running 'C:\sameeri\open\depot_tools\python276_bin\python.exe v8/third_
+party/instrumented_libraries/scripts/download_binaries.py' in 'C:\sameeri\advent
+ures'
+
+________ running 'C:\sameeri\open\depot_tools\python276_bin\python.exe v8/gypfil
+es/vs_toolchain.py update' in 'C:\sameeri\adventures'
+
+________ running 'C:\sameeri\open\depot_tools\python276_bin\python.exe v8/third_
+party/binutils/download.py' in 'C:\sameeri\adventures'
+
+________ running 'C:\sameeri\open\depot_tools\python276_bin\python.exe v8/gypfil
+es/download_gold_plugin.py' in 'C:\sameeri\adventures'
+Gold plugin download not supported on windows.
+
+________ running 'C:\sameeri\open\depot_tools\python276_bin\python.exe v8/tools/
+clang/scripts/update.py --if-needed' in 'C:\sameeri\adventures'
+
+________ running 'C:\sameeri\open\depot_tools\python276_bin\python.exe v8/gypfil
+es/gyp_v8 --running-as-hook' in 'C:\sameeri\adventures'
+GYP is now disabled by default in runhooks.
+
+If you really want to run this, either run
+`python gypfiles/gyp_v8` explicitly by hand
+or set the environment variable GYP_CHROMIUM_NO_ACTION=0.
+```

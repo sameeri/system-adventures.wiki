@@ -280,30 +280,69 @@ Awesome! Looks like it has done its job successfully.
 C:\sameeri\adventures>cd v8
 ```
 
+> Generate gyp files
+
+https://github.com/v8/v8/wiki/Building%20with%20Gyp
+
+Now we have sources, we can go ahead and build it. To do this we need to use `gyp files`.
+
+gypfiles first need to be generated.
+
 ```sh
 C:\sameeri\adventures\v8>python gypfiles/gyp_v8
 Updating projects from gyp files...
 ```
 
+Well, it finished but i didn't find any `sln` file in the build directory.
+
+That was annoying!
+
+Another google search.
+
 http://stackoverflow.com/questions/38015585/cannot-generate-solution-file-of-v8-with-gyp-for-visual-studio-2013
 
+> Set the `GYP_GENERATORS` environment variable
 
 ```sh
 C:\sameeri\adventures\v8>set GYP_GENERATORS=msvs
 
+> Regenerate the gyp files
+
 C:\sameeri\adventures\v8>python gypfiles/gyp_v8
 Updating projects from gyp files...
 ```
 
-Open All.sln in Visual Studio.
+I could not find the sln files yet again.
 
-Build solution.
+So i looked into the `gypfiles` directory.
+
+And both the sln files were there.
+
+> Build from Visual Studio
+
+I Opened up All.sln in Visual Studio and built the solution.
 
 All kinds of errors.
 
+I tried the same with all.sln.
+
+I couldn't make sense of the errors. Looked like dependencies were failing and i had no clue why.
+
 What the !
 
-After, reading and re-reading and trying for two days, Windows 8.1 SDK, and Python on Cygwin are the things that i do not have. I had Windows 10 SDK but maybe it doesn't use that. But anyways, i went back to the `msvs` option of generating gyp files.
+I tried using ninja.
+
+```sh
+$ ninja -C out/Debug d8
+```
+
+Other kinds of errors. 
+
+This time it had a `stddef.h` not found.
+
+I assumed that it was a problem with Windows SDK.
+
+Windows 8.1 SDK, and Python on Cygwin are the only things that i did not have. I had Windows 10 SDK but maybe it doesn't use that. But anyways, i went back to the `msvs` option of generating gyp files.
 
 The All.sln file was ready.
 

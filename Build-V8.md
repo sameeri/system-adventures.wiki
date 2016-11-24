@@ -1,4 +1,10 @@
+Okay! 
 
+We are on a mission here. Its the road to glory. 
+
+Let us go ahead and build V8.
+
+Since it does not look very easy, (looking from the docs, that is) we shall record each step so that we may refer to the process sometime later, if need be.
 
 ```sh
 C:\sameeri\adventures>fetch v8
@@ -227,3 +233,27 @@ Updating projects from gyp files...
 ```
 
 Open All.sln in Visual Studio.
+
+Build solution.
+
+All kinds of errors.
+
+What the !
+
+After, reading and re-reading and trying for two days, Windows 8.1 SDK, and Python on Cygwin are the things that i do not have. I had Windows 10 SDK but maybe it doesn't use that. But anyways, i went back to the `msvs` option of generating gyp files.
+
+The All.sln file was ready.
+
+And i built it. 
+
+I was crossing my fingers.
+
+Oh my God!! IT built it. Thank God. 
+
+That is fantastic.
+
+I can only trace it back to the Windows 8.1 SDK and Python on Cygwin as the missing dependencies.
+
+I would love to do this from scratch when i have enough time to list the dependencies correctly.
+
+For the purpose of this adventure we have built V8 successfully.

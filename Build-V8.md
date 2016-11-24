@@ -4,7 +4,47 @@ We are on a mission here. Its the road to glory.
 
 Let us go ahead and build V8.
 
+The build process is described in the project's wiki on Github. 
+
+https://github.com/v8/v8/wiki
+
 Since it does not look very easy, (looking from the docs, that is) we shall record each step so that we may refer to the process sometime later, if need be.
+
+Before anything else, I have to describe my platform.
+
+I have the following currently installed.
+
+* Windows 7
+* Microsoft Visual Studio 2015, community edition
+* VC++ is installed as well.
+* Cygwin with gcc and Make
+
+
+Lets jump to the Building part of the docs.
+
+> Do not just git clone the git Urls provided.
+
+That's the first warning.
+
+> Install depot_tools, instead.
+
+http://dev.chromium.org/developers/how-tos/install-depot-tools
+
+I followed the Windows version of this, 
+* first downloading and unzipping it
+* And adding the location of depot_tools to the PATH
+
+> Make sure you have depot_tools accessible.
+
+* This can be done by running the `gclient` command.
+
+```sh
+C:\sameeri\adventures>gclient
+```
+
+> Fetch source code
+
+* This can be done by running the `fetch` command.
 
 ```sh
 C:\sameeri\adventures>fetch v8
@@ -46,14 +86,27 @@ subprocess.CalledProcessError: Command '('C:\\sameeri\\open\\depot_tools\\python
 ith_branch_heads')' returned non-zero exit status 2
 ```
 
+Oh no! There goes our first error.
+
+The best way to tackle errors is to search Google.
+
+I have found these two references which are really important.
+
+There are more things to be done apparently.
+
 https://bugs.chromium.org/p/chromium/issues/detail?id=230691
 
 https://chromium.googlesource.com/chromium/src/+/master/docs/windows_build_instructions.md
 
+> Set the `DEPOT_TOOLS_WIN_TOOLCHAIN` environment variable 
 
 ```sh
 C:\sameeri\adventures>set DEPOT_TOOLS_WIN_TOOLCHAIN=0
 ```
+
+> Retry getting sources 
+
+* This can be done by running `gclient sync` command.
 
 ```sh
 C:\sameeri\adventures>gclient sync
@@ -80,11 +133,19 @@ Error: Command 'C:\\sameeri\\open\\depot_tools\\python276_bin\\python.exe v8/gyp
 files/landmines.py' returned non-zero exit status 1 in C:\sameeri\adventures
 ```
 
+Crap. More errors.
+
+Another search for "Build V8 in Visual Studio 2015" yielded:
+
 http://stackoverflow.com/questions/35031964/build-chromium-in-visual-studio-2015
+
+> Set the `GYP_MSVS_VERSION` environment variable
 
 ```sh
 C:\sameeri\adventures>set GYP_MSVS_VERSION=2015
 ```
+
+> Retry getting sources
 
 ```sh
 C:\sameeri\adventures>gclient sync
@@ -212,6 +273,8 @@ If you really want to run this, either run
 `python gypfiles/gyp_v8` explicitly by hand
 or set the environment variable GYP_CHROMIUM_NO_ACTION=0.
 ```
+
+Awesome! Looks like it has done its job successfully.
 
 ```sh
 C:\sameeri\adventures>cd v8

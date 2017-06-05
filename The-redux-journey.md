@@ -168,4 +168,12 @@ redux is a state management facility. It provides concepts. Also it provides us 
 
 All the state is contained in a store.
 
-The first step is to create a store.
+
+### Create a store, store.js
+
+The first step is to create a store. We can use the function `createStore` to create the store.
+
+Thus inside our store.js, `redux.createStore` is a dependency.
+
+We can selectively import the `createStore`exported method using the `import` statement.
+

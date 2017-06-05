@@ -75,3 +75,13 @@ Thus for every action, you might have a reducer.
 #### Store
 
 The representation of a system at any point of time, its state is termed `store` in redux.
+
+
+### Implementing a system
+
+#### A Vending machine
+
+##### Understanding 
+
+The first step to implementing a system is to understand it. What signals can a system receive, for each signal how does the system behave, how will the state change.
+

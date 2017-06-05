@@ -181,7 +181,11 @@ We can selectively import the `createStore`exported method using the `import` st
 import { createStore } from 'redux';
 ```
 
-Now we need to use this function. What does the createStore method take? How do we know?
+Now we need to use this function. What does the createStore method take? 
+
+What does it return?
+
+How do we know?
 
 There are two ways.
 

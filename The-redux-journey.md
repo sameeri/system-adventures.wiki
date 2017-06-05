@@ -104,3 +104,36 @@ function system(){
 
 }
 
+### Implementing the system
+
+To implement this system, we need to write code.
+
+We need a language, say JS.
+
+### Dependencies
+
+Since we have adopted this system of thought, instead of creating our own vocabulary and constructs, we shall depend on redux.
+
+Also, since ES6 has some nice features, we want to use it. But since complete support does not exist for ES6 on all platforms (JS engines), we should transpile code. Transpile it from the future set of ES features to the current set. 
+
+A tool is needed for this job. We have selected babel.
+
+### Specify dependencies
+
+* redux
+* babel-cli
+
+### Install dependencies 
+
+Use npm or yarn to install the required dependencies.
+
+### npm scripts
+
+Use the babel cli to create a destination to write transpiled code to, and specify the source to read from.
+Also we want to run code. Specify a script to run the store code.
+
+```json
+"start": "babel src --out-dir lib && node lib/store.js"
+```
+
+We can break apart the two commands in to separate scripts if needed.

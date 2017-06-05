@@ -85,3 +85,22 @@ The representation of a system at any point of time, its state is termed `store`
 
 The first step to implementing a system is to understand it. What signals can a system receive, for each signal how does the system behave, how will the state change.
 
+How does the user interact with the system?
+
+The user is going to ask for a drink
+
+The user is going to cancel his selection
+
+The user is going to see how much money is required
+
+The user is going to put in money
+
+The user is going to receive money back
+
+The user is going to get a drink
+
+
+function system(){
+
+}
+

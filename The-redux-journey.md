@@ -137,3 +137,25 @@ Also we want to run code. Specify a script to run the store code.
 ```
 
 We can break apart the two commands in to separate scripts if needed.
+
+### What does redux have?
+
+Create a src folder. Add a store.js
+
+And add this code
+
+```js
+pair@pearing-station:[174723]> npm start
+
+> @ start /home/pair/projects/telogical/understandingRedux
+> babel src --out-dir lib && node lib/store.js
+
+src/store.js -> lib/store.js
+{ __esModule: true,
+  createStore: [Function: createStore],
+  combineReducers: [Function: combineReducers],
+  bindActionCreators: [Function: bindActionCreators],
+  applyMiddleware: [Function: applyMiddleware],
+  compose: [Function: compose] }
+
+```

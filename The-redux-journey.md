@@ -159,3 +159,13 @@ src/store.js -> lib/store.js
   compose: [Function: compose] }
 
 ```
+
+### Again, what is redux?
+
+Lets revisit the definition of redux.
+
+redux is a state management facility. It provides concepts. Also it provides us with utilities to realize the concepts.
+
+All the state is contained in a store.
+
+The first step is to create a store.

@@ -54,7 +54,7 @@ But given something like that happens, the system should act upon it.
 
 Say blow airbags.
 
-### The players of redux
+### The players of redux: Understanding the vocabulary
 
 Given all this context of a system how does redux see this idea?
 

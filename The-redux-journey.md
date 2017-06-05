@@ -177,3 +177,14 @@ Thus inside our store.js, `redux.createStore` is a dependency.
 
 We can selectively import the `createStore`exported method using the `import` statement.
 
+### Read redux code
+
+What does the createStore method take? How do we know?
+
+There are two ways.
+
+* Read the docs http://redux.js.org/docs/api/createStore.html
+* Read the code https://github.com/reactjs/redux/blob/master/src/createStore.js
+
+
+
